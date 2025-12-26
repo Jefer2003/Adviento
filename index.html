@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Calendario de Adviento Virtual Romántico">
+    <title>Calendario de Adviento 2024 💕</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="snowflakes" id="snowflakes"></div>
+    <div class="particles" id="particles"></div>
+    <div class="container">
+        <header>
+            <h1>💕 Calendario de Adviento 💕</h1>
+            <p class="subtitle">Cada día una sorpresa especial para ti, mi amor</p>
+            <p class="date-counter" id="dateCounter"></p>
+        </header>
+        
+        <div class="calendar-grid" id="calendarGrid">
+            <!-- Las 24 ventanas se generarán con JavaScript -->
+        </div>
+        
+        <!-- Modal principal -->
+        <div class="modal" id="modal">
+            <div class="modal-content">
+                <span class="close" id="closeModal">&times;</span>
+                <div class="modal-body" id="modalBody">
+                    <!-- Contenido del día se mostrará aquí -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal de pregunta -->
+        <div class="modal" id="questionModal">
+            <div class="modal-content question-modal">
+                <div class="modal-body" id="questionBody">
+                    <!-- Pregunta se mostrará aquí -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Canvas para scratch card -->
+        <div class="modal" id="scratchModal">
+            <div class="modal-content scratch-modal">
+                <span class="close" id="closeScratch">&times;</span>
+                <div class="scratch-container">
+                    <canvas id="scratchCanvas"></canvas>
+                    <div class="scratch-content" id="scratchContent">
+                        <!-- Contenido oculto -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
+
